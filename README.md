@@ -11,7 +11,7 @@ Aplikasi berbasis web untuk mendigitalisasi pendataan siswa dan laporan kegiatan
 ## 🛠️ Teknologi yang Digunakan
 *   **Bahasa Pemrograman:** PHP (Native)
 *   **Database:** MySQL
-*   **Frontend:** Bootstrap (CSS), HTML5, JavaScript
+*   **Frontend:** Bootstrap (CSS), HTML, JavaScript
 *   **Tools:** XAMPP, VS Code
 
 ## 📂 Cara Instalasi (Localhost)
